@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Boto Mo, Fandom Mo? How Fame Became a Political Strategy in the Philippines</title>
+<meta name="claude:search" content="An interactive educational website about celebrity politics in the Philippines, styled in the blue, red, yellow and white of the Philippine flag, opening with a photo slideshow. Visitors expand an image-style accordion, click through a history timeline, switch media-analysis tabs, flip impact cards and run the FANDOM CHECK media literacy checklist. A student final project for Philippine Popular Culture.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700;800&family=Literata:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#0038A8;--red:#CE1126;--sun:#FCD116;--bg:#fff;--ink:#0b1a3f;--soft:#eef2fb;--line:#c9d4ee;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#07122e;--ink:#eef2fb;--soft:#10224f;--line:#26407f;--blue:#3d6fe0;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#07122e;--ink:#eef2fb;--soft:#10224f;--line:#26407f;--blue:#3d6fe0;color-scheme:dark}
+*,*:before,*:after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 60px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.06rem/1.7 Literata,Georgia,serif}
+h1,h2,h3,nav,button,.d{font-family:"Bricolage Grotesque",system-ui,sans-serif}
+h2{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.05;margin:0 0 1rem;text-align:center}
+h3{margin:.2rem 0 .4rem;line-height:1.2}
+p{max-width:68ch;margin-left:auto;margin-right:auto;text-align:justify;hyphens:auto}
+section>h3,.k{text-align:center}
+.arg{text-align:justify;hyphens:auto}
+.scale h3,.pane h3{text-align:left}
+button{font:inherit;cursor:pointer;border:0;color:inherit;background:none}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--blue)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--blue);display:flex;gap:.2rem;overflow-x:auto;padding:.5rem 1rem}
+nav a{color:#fff;text-decoration:none;font-weight:700;padding:.35rem .8rem;border-radius:99px;white-space:nowrap;font-size:.9rem}
+nav a.on{background:var(--sun);color:#0b1a3f}
+.hero{position:relative;min-height:88vh;display:grid;place-items:end start;overflow:hidden;color:#fff;background:#0b1a3f}
+/* Keep the navigation and opening hero within one viewport. */
+.hero{min-height:calc(100vh - 49px);min-height:calc(100svh - 49px)}
+@media(max-width:720px){.hero{min-height:calc(100vh - 45px);min-height:calc(100svh - 45px)}}
+.hs{position:absolute;inset:0;background-size:cover;background-position:center 30%;opacity:0;transition:opacity 1.2s ease;transform:scale(1.03)}
+.hs.on{opacity:1;animation:kb 7s ease-out forwards}
+@keyframes kb{to{transform:scale(1.1)}}
+.hero .ov{position:absolute;inset:0;background:linear-gradient(160deg,rgba(0,56,168,.85),rgba(11,26,63,.45) 55%,rgba(206,17,38,.82))}
+.hero .t{z-index:2}
+.hc{position:absolute;right:1.2rem;bottom:1.4rem;z-index:3;display:flex;align-items:center;gap:.6rem}
+.hc .ar{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.18);color:#fff;font-size:1.4rem;line-height:1}
+.hc .ar:hover{background:var(--sun);color:#0b1a3f}
+.dots{display:flex;gap:.4rem}
+.dots button{width:12px;height:12px;border-radius:50%;background:rgba(255,255,255,.45);padding:0}
+.dots button.on{background:var(--sun);width:28px;border-radius:99px}
+.cap{position:absolute;left:1.5rem;top:1.2rem;z-index:3;color:#fff;font:700 .95rem "Bricolage Grotesque",sans-serif;background:rgba(11,26,63,.55);padding:.3rem .8rem;border-radius:99px}
+.sun{position:absolute;left:min(12vw,110px);top:50%;width:150px;height:150px;margin-top:-75px;border-radius:50%;background:radial-gradient(circle,var(--sun) 34%,transparent 35%),repeating-conic-gradient(var(--sun) 0 7deg,transparent 7deg 45deg);animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero .t{position:relative;padding:3rem 1.5rem 4rem;max-width:1100px;margin:0 auto;width:100%}
+.hero h1{font-size:clamp(2.6rem,9vw,6.5rem);line-height:.9;margin:0;font-weight:800;letter-spacing:-.02em}
+.hero h1 span{display:block;color:var(--sun)}
+.hero p{font-size:1.15rem;text-align:left;margin-left:0}
+section{padding:4.5rem 1.2rem;max-width:1100px;margin:auto}
+.k{display:block;font:700 .85rem "Bricolage Grotesque",sans-serif;color:var(--red);margin-bottom:.3rem}
+.acc{display:flex;gap:.5rem;height:380px;margin-top:1.5rem}
+.acc button{flex:1;border-radius:18px;position:relative;overflow:hidden;text-align:left;color:#fff;transition:flex .5s;padding:1.2rem;display:flex;flex-direction:column;justify-content:flex-end}
+.acc button.open{flex:5}
+.acc .ic{position:absolute;inset:0;background-size:cover;background-position:center;z-index:-1;transition:transform .6s}.acc button{isolation:isolate}.acc button:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,var(--sh) 5%,transparent 70%)}.acc .open .ic{transform:scale(1.05)}
+.acc .x{opacity:0;transition:opacity .3s;max-width:40ch;font-family:Literata,serif;font-size:.98rem}
+.acc .open .x{opacity:1}
+.acc b{font-size:1.25rem}
+@media(max-width:720px){.acc{flex-direction:column;height:560px}}
+.arg{border-left:8px solid var(--sun);background:var(--soft);padding:1.2rem 1.5rem;border-radius:0 14px 14px 0;margin-top:2rem;font-size:1.15rem}
+.tl{display:flex;gap:0;margin:1.5rem 0;border-bottom:4px solid var(--blue);overflow-x:auto}
+.tl button{flex:1;min-width:120px;padding:.8rem;font-weight:700;border-bottom:6px solid transparent;margin-bottom:-4px}
+.tl button.on{border-color:var(--red);color:var(--red)}
+.pane{background:var(--soft);border-radius:16px;padding:1.4rem;min-height:140px}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.chips button{border:2px solid var(--blue);border-radius:99px;padding:.4rem 1rem;font-weight:700}
+.chips button.on{background:var(--blue);color:#fff}
+.stat{display:flex;gap:1.2rem;align-items:center;background:var(--red);color:#fff;border-radius:16px;padding:1.2rem 1.5rem;margin:1.5rem 0}
+.stat .n{font:800 3.5rem/1 "Bricolage Grotesque",sans-serif;color:var(--sun)}
+.flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1.5rem 0}
+.flip{perspective:900px;height:210px}
+.flip .in{position:relative;width:100%;height:100%;transition:transform .6s;transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}
+.flip .f,.flip .b{position:absolute;inset:0;backface-visibility:hidden;border-radius:16px;padding:1.2rem;display:flex;flex-direction:column;justify-content:center}
+.flip .f{background:var(--blue);color:#fff;font:800 1.6rem "Bricolage Grotesque",sans-serif}
+.flip .f small{font:400 .9rem Literata,serif;opacity:.85}
+.flip .b{background:var(--sun);color:#0b1a3f;transform:rotateY(180deg)}
+.yt{display:flex;align-items:center;gap:1rem;margin-top:1rem;padding:1rem 1.2rem;border-radius:16px;background:var(--red);color:#fff;text-decoration:none;font-family:"Bricolage Grotesque",sans-serif;max-width:460px}
+.yt svg{width:44px;height:44px;flex:none;fill:none;stroke:var(--sun);stroke-width:1.8;color:var(--sun)}
+.yt:hover{background:var(--blue)}
+.vote{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.big .lk{display:flex;align-items:center;gap:.5rem;background:#fff;color:#0b1a3f;margin-top:.8rem}
+.lk svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.big #yes.on{background:var(--sun)}
+.big #no.on{background:var(--red);color:#fff}
+.scale{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.scale div{border-radius:16px;padding:1.2rem;border:3px solid var(--line)}
+.scale div:first-child{border-color:var(--sun)}
+.scale div:last-child{border-color:var(--red)}
+@media(max-width:620px){.scale{grid-template-columns:1fr}}
+.fc{display:grid;grid-template-columns:repeat(6,1fr);gap:.5rem;margin:1.5rem 0}
+.fc button{aspect-ratio:1;border-radius:14px;background:var(--blue);color:#fff;font:800 clamp(1rem,3.5vw,1.8rem) "Bricolage Grotesque",sans-serif;transition:transform .2s,background .2s;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.3rem;position:relative;overflow:hidden}
+.fc svg{width:48%;height:48%;fill:none;stroke:var(--sun);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.fc button.on svg{stroke:var(--red)}
+.fc button.done svg{stroke:#fff}
+.fc button.on{background:var(--sun);color:#0b1a3f;transform:translateY(-6px)}
+.fc button.done{background:var(--red)}
+.meter{height:14px;background:var(--soft);border-radius:99px;overflow:hidden;margin:.6rem 0}
+.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--red),var(--sun));transition:width .4s}
+.ok{margin-top:.6rem;padding:.5rem 1rem;border-radius:99px;background:var(--blue);color:#fff;font-weight:700}
+.big{background:var(--blue);color:#fff;border-radius:20px;padding:2rem;text-align:center;margin:2rem 0}
+.big button{background:var(--sun);color:#0b1a3f;padding:.7rem 1.4rem;border-radius:99px;font-weight:800;margin-top:.8rem}
+blockquote{margin:2rem 0;font-size:1.3rem;border-left:8px solid var(--red);padding-left:1.2rem}
+footer{background:var(--red);color:#fff;text-align:center;padding:2rem 1rem}
+@media(prefers-reduced-motion:reduce){.hs.on{animation:none}}
+
+/* Introduction section refresh */
+#intro{max-width:1120px;padding-top:5rem;padding-bottom:5rem}
+#intro .k{text-align:left;letter-spacing:.08em;text-transform:uppercase}
+#intro h2{text-align:left;max-width:780px;margin:.35rem auto 1rem;font-size:clamp(2.1rem,4.2vw,3.35rem);letter-spacing:-.035em}
+#intro .intro-lead{max-width:760px;margin:0 auto 2rem 0;text-align:left;font-size:1.12rem;line-height:1.8;color:var(--ink)}
+/* Image accordion: one featured image expands while the others stay as slim panels */
+.acc-wrap{max-width:900px;margin:0 auto}
+.acc{height:340px;gap:.55rem;margin:1.2rem auto 0}
+.acc button{min-width:0;flex:1 1 0;padding:1.1rem;border:2px solid transparent;text-align:left;color:#fff;justify-content:flex-end;box-shadow:0 10px 28px rgba(11,26,63,.13);text-shadow:0 2px 8px rgba(0,0,0,.65);transition:flex .55s cubic-bezier(.2,.75,.25,1),transform .35s,border-color .35s,box-shadow .35s}
+.acc button.open{flex:5 1 0;transform:translateY(-4px);border-color:var(--sun);box-shadow:0 18px 38px rgba(11,26,63,.22)}
+.acc button:focus-visible{outline:3px solid var(--sun);outline-offset:4px}
+.acc .ic{position:absolute;inset:0;z-index:-2;background-position:center;background-size:cover;transition:transform .7s,filter .5s}
+.acc button:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(4,14,39,.08) 8%,rgba(4,14,39,.22) 42%,rgba(4,14,39,.88) 100%)}
+.acc button:not(.open) .ic{filter:saturate(.82) brightness(.78)}
+.acc button.open .ic{transform:scale(1.055)}
+.acc b{position:relative;display:block;font:800 1.08rem/1.2 "Bricolage Grotesque",sans-serif;transition:font-size .3s;overflow-wrap:anywhere}
+.acc button:not(.open) b{writing-mode:vertical-rl;transform:rotate(180deg);align-self:center;max-height:100%;font-size:1rem;letter-spacing:.015em}
+.acc .x{display:none;opacity:0;max-width:42ch;margin-top:.55rem;font:400 .92rem/1.55 Literata,Georgia,serif;transition:opacity .3s .15s}
+.acc .open .x{display:block;opacity:1}
+.acc-hint{font:600 .82rem "Bricolage Grotesque",sans-serif;color:var(--ink);opacity:.68;margin:.8rem 0 0;text-align:left}
+.yt{display:flex;align-items:center;gap:1rem;margin:1.2rem 0 2rem;padding:1rem 1.3rem;border-radius:16px;background:var(--red);color:#fff;text-decoration:none;font-family:"Bricolage Grotesque",sans-serif;max-width:460px;box-shadow:0 8px 20px rgba(206,17,38,.18);transition:transform .2s,background .2s}
+.yt[hidden]{display:none}
+.yt:hover{background:var(--blue);transform:translateY(-2px)}
+#intro>p:not(.intro-lead){max-width:760px;margin:2rem auto 0 0;text-align:left;line-height:1.8}
+#intro .arg{max-width:900px;margin:1.5rem 0 0;font-size:1.04rem;line-height:1.75}
+@media(max-width:850px){.acc{height:330px;gap:.5rem}.acc button{padding:.9rem}.acc button.open{flex:4 1 0}.acc b{font-size:1rem}}
+@media(max-width:520px){#intro{padding:3.5rem 1rem}#intro h2{text-align:left}.acc{height:520px;flex-direction:column}.acc button{flex:1 1 0;padding:.85rem 1rem;border-radius:15px}.acc button.open{flex:3.2 1 0;transform:none}.acc button:not(.open){justify-content:center}.acc button:not(.open) b{writing-mode:horizontal-tb;transform:none;align-self:flex-start;font-size:.98rem}.acc b{font-size:1.05rem}.acc .x{max-width:55ch;font-size:.86rem}}
+
+/* FIX: Introduction text alignment */
+#intro > p:not(.intro-lead) {
+    max-width: 900px;
+    margin: 2rem 0 0;
+    text-align: left;
+    line-height: 1.8;
+    hyphens: none;
+    overflow-wrap: normal;
+    word-spacing: normal;
+}
+
+#intro .arg {
+    max-width: 900px;
+    margin: 1.5rem 0 0;
+    padding: 1.2rem 1.5rem;
+    text-align: left;
+    line-height: 1.8;
+    hyphens: none;
+    word-spacing: normal;
+    overflow-wrap: normal;
+}
+
+#intro .arg b {
+    display: inline;
+    margin-right: 3px;
+}
+
+#intro .intro-lead {
+    text-align: left;
+    line-height: 1.8;
+    hyphens: none;
+    overflow-wrap: normal;
+}
+
+/* Responsive adjustment */
+@media (max-width: 600px) {
+    #intro > p:not(.intro-lead),
+    #intro .arg {
+        max-width: 100%;
+        text-align: left;
+    }
+
+    #intro .arg {
+        padding: 1rem;
+    }
+}
+
+
+/* =====================================
+   INTRODUCTION SECTION - ALIGNMENT FIX
+===================================== */
+
+#intro {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 4rem 1.2rem;
+}
+
+/* Section label */
+#intro .k {
+    display: block;
+    text-align: left;
+    margin: 0 0 0.5rem;
+}
+
+/* Main heading */
+#intro h2 {
+    max-width: 900px;
+    width: 100%;
+    margin: 0 0 1rem;
+    text-align: left;
+}
+
+/* First paragraph */
+#intro .intro-lead {
+    max-width: 900px;
+    width: 100%;
+    margin: 0 0 2rem;
+    text-align: left;
+    line-height: 1.8;
+    hyphens: none;
+}
+
+/* Image accordion alignment */
+#intro .acc-wrap {
+    max-width: 900px;
+    width: 100%;
+    margin: 0;
+}
+
+#intro .acc {
+    width: 100%;
+    margin: 0;
+}
+
+/* Paragraph after accordion */
+#intro > p:not(.intro-lead) {
+    max-width: 900px;
+    width: 100%;
+    margin: 2rem 0 0;
+    text-align: left;
+    line-height: 1.8;
+    hyphens: none;
+    word-spacing: normal;
+}
+
+/* Central argument box */
+#intro .arg {
+    max-width: 900px;
+    width: 100%;
+    margin: 1.5rem 0 0;
+    padding: 1.2rem 1.5rem;
+    text-align: left;
+    line-height: 1.8;
+    hyphens: none;
+    overflow-wrap: normal;
+}
+
+/* Keep the label and argument text inline */
+#intro .arg b {
+    display: inline;
+    margin-right: 3px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+    #intro {
+        padding: 3rem 1rem;
+    }
+
+    #intro h2,
+    #intro .intro-lead,
+    #intro > p:not(.intro-lead),
+    #intro .arg,
+    #intro .acc-wrap {
+        max-width: 100%;
+    }
+
+    #intro .arg {
+        padding: 1rem;
+    }
+}
+
+
+
+/* History section: era figures, icon chips, cleaner panes */
+.pane p{text-align:left;margin-left:0;hyphens:none}
+#tl{overflow-x:auto;overflow-y:hidden}
+.era{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:1.8rem;align-items:center;animation:swap .4s ease}
+@keyframes swap{from{opacity:0;transform:translateY(8px)}}
+.era figure{margin:0;position:relative;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:#0b1a3f;box-shadow:0 10px 26px rgba(11,26,63,.2)}
+.era figure>svg,.era figure>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.era figcaption{position:absolute;left:.7rem;bottom:.7rem;z-index:2;background:rgba(11,26,63,.78);color:#fff;font:700 .8rem "Bricolage Grotesque",sans-serif;padding:.25rem .75rem;border-radius:99px}
+.era .ep{font:700 .85rem "Bricolage Grotesque",sans-serif;color:var(--red)}
+.era h3{font-size:clamp(1.5rem,3vw,2rem);margin:.15rem 0 .7rem;text-align:left}
+.era p{margin:0;max-width:46ch;font-size:1.12rem;line-height:1.75}
+.tg{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:1.1rem 0 0}
+.tg li{font:700 .85rem "Bricolage Grotesque",sans-serif;background:var(--bg);border:2px solid var(--line);border-radius:99px;padding:.2rem .8rem}
+#chips button{display:inline-flex;align-items:center;gap:.5rem}
+.ci{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.why{display:flex;gap:1.3rem;align-items:center;animation:swap .4s ease}
+.why .bd{width:76px;height:76px;flex:none;border-radius:50%;background:var(--blue);display:grid;place-items:center;box-shadow:0 0 0 6px var(--bg),0 0 0 9px var(--sun)}
+.why .bd svg{width:38px;height:38px;fill:none;stroke:var(--sun);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.why p{margin:0;font-size:1.15rem;line-height:1.7;max-width:56ch}
+@media(max-width:700px){.era{grid-template-columns:1fr}.why{flex-direction:column;align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){.era,.why{animation:none}}
+.era figure.n2>img{width:50%}.era figure.n2>img+img{left:50%}
+
+/* History section v3 */
+.lead{text-align:center;max-width:58ch;margin:0 auto 1.6rem;font-size:1.08rem;opacity:.85;hyphens:none}
+#tl button{display:flex;align-items:center;justify-content:center;gap:.55rem;min-width:150px}
+#tl button i{font:800 .8rem "Bricolage Grotesque",sans-serif;font-style:normal;width:24px;height:24px;flex:none;border-radius:50%;display:grid;place-items:center;border:2px solid var(--blue);color:var(--blue)}
+#tl button.on i{background:var(--red);border-color:var(--red);color:#fff}
+.era{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:2rem}
+.era figure{aspect-ratio:5/4}
+.era h3{font-size:clamp(1.7rem,3.2vw,2.4rem)}
+.era p{font-size:1.2rem}
+.nxe{margin-top:1.3rem;background:var(--blue);color:#fff;font:700 .9rem "Bricolage Grotesque",sans-serif;padding:.55rem 1.2rem;border-radius:99px;transition:background .2s,color .2s}
+.nxe:hover{background:var(--sun);color:#0b1a3f}
+#chips{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem}
+#chips button{flex-direction:column;justify-content:flex-start;text-align:center;border-radius:16px;padding:1rem .7rem;line-height:1.25;font-size:.98rem;gap:.5rem}
+#chips .ci{width:30px;height:30px}
+.why p{font-size:1.25rem;max-width:none}
+.shift{display:grid;grid-template-columns:1fr auto 1fr;gap:1rem;align-items:stretch;margin-top:1.2rem}
+.sc{border-radius:18px;padding:1.4rem 1.5rem}
+.sc small{display:block;font:700 .82rem "Bricolage Grotesque",sans-serif;opacity:.8;margin-bottom:.3rem}
+.sc h4{font:800 1.3rem/1.2 "Bricolage Grotesque",sans-serif;margin:0 0 .9rem}
+.sc ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.sc li{padding-left:1.3rem;position:relative;line-height:1.55}
+.sc li:before{content:"";position:absolute;left:0;top:.62em;width:.55rem;height:.55rem;border-radius:50%;background:currentColor;opacity:.45}
+.sc.old{background:var(--soft);border:2px solid var(--line)}
+.sc.new{background:var(--blue);color:#fff}
+.sc.new li:before{background:var(--sun);opacity:1}
+.shift .mid{display:grid;place-items:center}
+.shift .mid svg{width:46px;height:46px;padding:11px;border-radius:50%;background:var(--red);fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.shn{text-align:center;margin:1.1rem auto 0;font:700 1.08rem "Bricolage Grotesque",sans-serif;color:var(--red)}
+@media(max-width:760px){#chips{grid-template-columns:1fr 1fr}.shift{grid-template-columns:1fr}.shift .mid{display:none}}
+
+/* Impact panel within media analysis */
+.media-impact{margin-top:2.5rem;padding:1.5rem;border-radius:20px;background:var(--soft);border-top:6px solid var(--sun)}
+.media-impact>h3{font-size:clamp(1.4rem,3vw,2rem);text-align:left;margin:0 0 1.2rem}
+.media-impact .cost,.media-impact .who,.media-impact .hope{margin-top:.8rem}
+.media-impact .cc,.media-impact .wc,.media-impact .hp{background:var(--bg);border-color:var(--line)}
+.media-impact .cc{padding:1rem;border-radius:14px}.media-impact .hp{color:var(--ink);padding:1rem;border-radius:14px;border-top:4px solid var(--sun);min-width:0}
+.media-impact .hp h4{color:var(--blue)}
+.media-impact .hp p{color:var(--ink)}
+.media-impact .mi-sub{margin:1.8rem 0 .6rem;text-align:left;font:800 1.2rem/1.25 "Bricolage Grotesque",sans-serif}
+.media-impact p{text-align:left;hyphens:none}
+@media(max-width:600px){.media-impact{padding:1rem}}/* Media analysis v2 */
+#mt{overflow-x:auto;overflow-y:hidden}
+#mt button{display:flex;align-items:center;justify-content:center;gap:.55rem;min-width:170px}
+.mp{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:1.6rem;animation:swap .4s ease}
+.mq{border-radius:16px;padding:1.6rem;display:flex;flex-direction:column;justify-content:space-between;gap:1.4rem;min-height:270px;color:#fff}
+.mq.blue{background:var(--blue)}.mq.red{background:var(--red)}.mq.sun{background:var(--sun);color:#0b1a3f}
+.mq .bd{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.18)}
+.mq.sun .bd{background:rgba(11,26,63,.12)}
+.mq .bd svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.mqt{font:800 clamp(1.5rem,2.8vw,2.1rem)/1.12 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em}
+.mpts{list-style:none;margin:0;padding:0;display:grid;gap:1rem;align-content:center}
+.mpts li{display:grid;gap:.15rem;padding-bottom:1rem;border-bottom:2px solid var(--line)}
+.mpts li:last-child{border-bottom:0;padding-bottom:0}
+.mpts b{font-size:1.12rem}.mpts span{line-height:1.6}
+.mp .stat{margin:.4rem 0 0;padding:.9rem 1.2rem;gap:1rem}.mp .stat .n{font-size:2.8rem}
+@media(max-width:760px){.mp{grid-template-columns:1fr}.mq{min-height:0}}
+@media(prefers-reduced-motion:reduce){.mp{animation:none}}
+
+/* Media analysis v3: evidence image per tab */
+.mr{display:grid;gap:1.2rem;align-content:start}
+.mr .mq{min-height:0;flex-direction:row;align-items:center;justify-content:flex-start;gap:1rem;padding:1.1rem 1.3rem}
+.mr .mq .bd{width:48px;height:48px;flex:none}
+.mr .mqt{font-size:clamp(1.2rem,2.2vw,1.6rem)}
+.mr .mpts{margin:0}
+.mf{margin:0;border-radius:14px;overflow:hidden;background:#0b1a3f;box-shadow:0 10px 26px rgba(11,26,63,.2);align-self:start}
+.mf img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.mf.wide img{aspect-ratio:auto;object-fit:contain;background:#fff}
+.mf figcaption{color:#fff;font:600 .85rem/1.4 "Bricolage Grotesque",sans-serif;padding:.55rem .9rem}
+.mfs{display:grid;gap:1rem;align-self:start}
+
+/* Critical evaluation v2 */
+.cost,.who{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.2rem}
+.cc,.wc{border-radius:16px;padding:1.4rem}
+.cc{background:var(--soft);border-top:6px solid var(--sun)}
+.ic2{width:44px;height:44px;flex:none;border-radius:50%;background:var(--blue);display:grid;place-items:center}
+.ic2 svg{width:24px;height:24px;fill:none;stroke:var(--sun);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.cc .ic2{margin-bottom:.8rem}
+.cc h4,.wc h4,.hp h4{font:800 1.25rem/1.2 "Bricolage Grotesque",sans-serif;margin:0 0 .4rem}
+.cc p,.wc p,.hp p{margin:0;text-align:left;hyphens:none;line-height:1.65;max-width:none}
+.wc{border:3px solid var(--line)}.wc.w1{border-color:var(--sun)}.wc.w2{border-color:var(--red)}.wc.w3{border-color:var(--blue)}
+.wc .tg{margin:.2rem 0 .9rem}
+.hope{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;background:var(--blue);color:#fff;border-radius:20px;padding:1.6rem;margin-top:1.2rem}
+.hp{display:flex;gap:1rem;align-items:flex-start}
+.hp .ic2{background:rgba(255,255,255,.16)}
+@media(max-width:760px){.cost,.who,.hope{grid-template-columns:1fr}}
+
+/* Advocacy v2 */
+.lead2{text-align:center;max-width:60ch;font-size:1.2rem;line-height:1.75;hyphens:none}
+.qs{text-align:center;margin:1.4rem auto 0;font:800 clamp(1.4rem,3vw,2rem)/1.2 "Bricolage Grotesque",sans-serif;color:var(--blue)}
+.qs small{display:block;font:700 .9rem "Bricolage Grotesque",sans-serif;color:var(--red);margin-bottom:.4rem}
+.qs span{display:block}.qs span:first-of-type{opacity:.55}
+.fcw{margin-top:3rem}
+.fcw>h3{text-align:center;font-size:1.6rem;margin:0 0 .2rem}.fsub{text-align:center;margin:0 auto}
+.fc button{aspect-ratio:auto;min-height:96px;padding:.8rem .3rem}
+.fc .fi{width:30px;height:30px}
+.fc .tk{position:absolute;top:6px;right:6px;width:20px;height:20px;border-radius:50%;background:#fff;display:none;place-items:center}
+.fc .tk svg{width:14px;height:14px;stroke-width:3}
+.fc button.done .tk{display:grid}
+.fc button.done .tk svg{stroke:var(--red)}
+.fcq{display:flex;gap:1.3rem;align-items:flex-start;animation:swap .3s ease}
+.fl{font:800 3.6rem/1 "Bricolage Grotesque",sans-serif;color:var(--red);width:3.4rem;text-align:center;flex:none}
+.fb{flex:1;min-width:0}
+.fb h3{margin:.1rem 0 .6rem;font-size:1.45rem;text-align:left}
+.fr{display:flex;gap:1.2rem;align-items:center}
+.fr p{margin:0;text-align:left;hyphens:none;max-width:none;flex:1;font-size:1.12rem}
+.ck{width:54px;height:54px;flex:none;border-radius:50%;border:3px solid var(--blue);background:var(--bg);color:var(--blue);display:grid;place-items:center;transition:background .2s,color .2s,border-color .2s}
+.ck svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.ck:hover{background:var(--blue);color:#fff}
+.ck.on,.ck.on:hover{background:var(--red);border-color:var(--red);color:#fff}
+.fcm{display:flex;align-items:center;gap:1rem;margin-top:.8rem}
+.fcm .meter{flex:1;margin:0}
+#res{margin:0;text-align:right;max-width:none;font-weight:700}
+#at{overflow-x:auto;overflow-y:hidden}
+#at button{display:flex;align-items:center;justify-content:center;gap:.55rem;min-width:170px}
+.act{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;animation:swap .4s ease}
+.ai{background:var(--bg);border-left:6px solid var(--sun);border-radius:0 14px 14px 0;padding:1rem 1.2rem;display:grid;gap:.3rem;align-content:start}
+.ai b{font-size:1.08rem;line-height:1.25}.ai span{line-height:1.6}
+#act blockquote{font:700 clamp(1.3rem,2.6vw,1.8rem)/1.35 "Bricolage Grotesque",sans-serif;padding:.3rem 0 .3rem 1.3rem;margin:2.5rem 0}
+.refl{background:var(--soft);border-left:8px solid var(--sun);border-radius:0 16px 16px 0;padding:1.5rem 1.8rem;max-width:860px;margin:1rem auto 0}
+.refl p{margin:0 0 1rem;max-width:none;text-align:left;hyphens:none;line-height:1.8}
+.refl .fin{font:800 1.2rem/1.45 "Bricolage Grotesque",sans-serif;margin:0}
+@media(max-width:560px){.fc{grid-template-columns:repeat(3,1fr)}.fcq{flex-direction:column;gap:.4rem}.fr{align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){.fcq,.act{animation:none}}
+
+/* Group reflection v2 */
+.rf{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:1.4rem;margin-top:1.2rem;align-items:stretch}
+.rfs{list-style:none;margin:0;padding:0;background:var(--soft);border-radius:20px;padding:1.6rem 1.8rem;display:grid;gap:1.3rem;align-content:center}
+.rfs li{display:grid;grid-template-columns:2.2rem 1fr;gap:1rem;align-items:start;position:relative}
+.rfs li:not(:last-child):after{content:"";position:absolute;left:1.1rem;top:2.4rem;bottom:-1.1rem;width:2px;background:var(--line)}
+.rn{width:2.2rem;height:2.2rem;border-radius:50%;border:2px solid var(--blue);color:var(--blue);display:grid;place-items:center;font:800 .95rem "Bricolage Grotesque",sans-serif;background:var(--bg);position:relative;z-index:1}
+.rfs p{margin:0;max-width:none;text-align:left;hyphens:none;line-height:1.75;font-size:1.08rem}
+.rfq{background:var(--blue);color:#fff;border-radius:20px;border-top:8px solid var(--sun);padding:1.8rem;display:flex;flex-direction:column;justify-content:flex-end;gap:1.2rem}
+.rfq p{margin:0;max-width:none;text-align:left;hyphens:none}
+.rfp{line-height:1.7;font-size:1.05rem;opacity:.92}
+.rfb{font:800 clamp(1.6rem,3vw,2.2rem)/1.12 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em}
+@media(max-width:760px){.rf{grid-template-columns:1fr}}
+
+/* References */
+#refs .rh{text-align:left;font-size:1.3rem;margin:1.5rem 0 .8rem}
+.rl{list-style:none;margin:0;padding:0;display:grid;gap:.9rem;max-width:900px}
+.rl li{padding-left:2rem;text-indent:-2rem;line-height:1.65;overflow-wrap:anywhere}
+.rl li b{font-size:.95rem}
+.rl a{color:var(--blue);text-decoration:underline}
+.gap{background:rgba(252,209,22,.4);border-radius:4px;padding:0 .25em;text-indent:0}
+/* References: scannable citation cards */
+#refs{max-width:1120px}
+#refs .lead{max-width:68ch;line-height:1.7}
+#refs .rh{display:flex;align-items:center;gap:.7rem;text-align:left;font-size:1.2rem;margin:2rem 0 .85rem}
+#refs .rh:before{content:"";width:.55rem;height:1.35rem;border-radius:99px;background:var(--sun);flex:none}
+#refs .rl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;max-width:none}
+#refs .rl li{min-width:0;padding:1rem 1.1rem;text-indent:0;line-height:1.65;overflow-wrap:anywhere;background:var(--soft);border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:12px}
+#refs .rl li b{display:block;font:800 .78rem/1.3 "Bricolage Grotesque",sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--red);margin-bottom:.45rem}
+#refs .rl a{display:inline-flex;align-items:center;gap:.25rem;margin-top:.45rem;color:var(--blue);font:700 .88rem/1.4 "Bricolage Grotesque",sans-serif;text-decoration:none;overflow-wrap:anywhere}
+#refs .rl a:hover{text-decoration:underline;text-underline-offset:3px}
+#refs .rl a:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:3px}
+#refs .rl a:after{content:"↗";font-size:1rem}
+@media(max-width:700px){#refs .rl{grid-template-columns:1fr}#refs .rh{margin-top:1.6rem}}
+</style>
+</head>
+<body>
+<nav id="nav"><a href="#intro">Introduction</a><a href="#history">Background</a><a href="#media">Media analysis</a><a href="#impact">Evaluation</a><a href="#act">Advocacy</a><a href="#refs">References</a></nav>
+
+<header class="hero"><div id="hsl" aria-hidden="true"></div><div class="ov"></div><span class="cap" id="cap"></span><div class="t">
+<h1>Boto mo,<span>fandom mo?</span></h1>
+<p>How fame became a political strategy in the Philippines.</p></div><div class="hc"><button class="ar" id="pv" aria-label="Previous slide">‹</button><div class="dots" id="dots"></div><button class="ar" id="nx" aria-label="Next slide">›</button></div></header>
+
+<section id="intro"><span class="k">Overview and introduction</span>
+<h2>When politics feels like showbiz</h2>
+<p class="intro-lead">Scroll through TikTok, turn on the evening news, or listen to debates at a Sunday family gathering—it is getting harder to tell where Philippine entertainment ends and politics begins. Fame has evolved from background noise into calculated political currency.</p>
+<div class="acc-wrap"><div class="acc" id="acc" aria-label="Examples of celebrity politics"></div><p class="acc-hint">Select a card to explore how entertainment shapes political messaging.</p></div>
+<a class="yt" id="campaignVideo" href="https://youtu.be/gHYgM1Ow5O0" target="_blank" rel="noopener" hidden aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg><span><b>Watch: campaign as drama</b><br>See the campaign video on YouTube</span></a>
+<p style="margin-top:2rem">In a hyper-connected age, the mechanics of fandom—parasocial attachment, algorithmic amplification and fiercely loyal fan bases—are reshaping how Filipinos choose leaders. When charisma and viral visibility overshadow platforms and track records, democratic governance faces a critical test.</p>
+<div class="arg"><b class="d">Central argument.</b> Celebrity politics in the Philippines is no longer accidental. It is a deliberate, institutionalized strategy that merges traditional patronage politics with digital fandom culture, turning voters into fans and elections into popularity contests.</div>
+</section>
+
+<section id="history"><span class="k">Socio-historical background</span>
+<h2>From the silver screen to the FYP</h2>
+<p class="lead">The historical roots and structural conditions that let celebrity politics grow in the Philippines.</p>
+<div class="tl" id="tl" role="tablist"></div><div class="pane" id="tlp" aria-live="polite" style="padding:1.2rem"></div>
+<h3 style="margin-top:2rem">What made it possible?</h3>
+<div class="chips" id="chips"></div><div class="pane" id="chp" style="margin-top:1rem;min-height:90px;padding:1.6rem"></div>
+<h3 style="margin-top:3rem">From 30-second ads to viral reels</h3>
+<div class="shift"><div class="sc old"><small>Before</small><h4>TV and radio era</h4><ul><li>Only big network stars could run.</li><li>Campaigns were expensive and centralized.</li><li>The message came in 30-second TV ads.</li></ul></div>
+<div class="mid"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+<div class="sc new"><small>Now</small><h4>Digital era, 2010s–2026</h4><ul><li>Vloggers, TikTokers and influencers can run too.</li><li>Fame is cheaper and faster to build.</li><li>Fandoms become online campaign volunteers.</li><li>The message moves as reels, memes and livestreams.</li></ul></div></div>
+<p class="shn">Algorithms push personality over policy.</p>
+</section>
+
+<section id="media"><span class="k">Media analysis</span>
+<h2>Reading the spectacle</h2>
+<p class="lead">How fandom, disinformation and humor shape public opinion, influence elections and affect democratic life.</p>
+<div class="tl" id="mt" role="tablist"></div><div class="pane" id="mtp" aria-live="polite" style="padding:1.2rem"></div>
+<div class="media-impact">
+<h3>IV. Impact on Society and Democracy</h3>
+<h4 class="mi-sub">The Costs</h4>
+<div class="cost"><div class="cc"><h4>Policy takes a backseat</h4><p>Elections become popularity contests instead of debates about real issues like poverty, healthcare, and food security.</p></div><div class="cc"><h4>Blind loyalty over critical thinking</h4><p>People support candidates like idols, making accountability difficult.</p></div><div class="cc"><h4>Image over public service</h4><p>Politicians may prioritize visible, viral projects over the essential but less glamorous services that marginalized communities need.</p></div></div>
+<h4 class="mi-sub">Who Benefits and Who Loses</h4>
+<div class="who"><div class="wc w1"><h4>Benefits</h4><p>Celebrities, political families, and media professionals—fame lowers the barrier to entry into power without needing proven policy expertise.</p></div><div class="wc w2"><h4>Pays the cost</h4><p>Ordinary citizens, especially poor and marginalized groups whose concerns receive less attention. Qualified but unknown candidates also struggle to compete against name recall.</p></div></div>
+<h4 class="mi-sub">Paths Toward Change</h4>
+<div class="hope"><div class="hp"><div><h4>Voter education</h4><p>Encourages citizens to vote based on platforms and track records, not popularity.</p></div></div><div class="hp"><div><h4>Grassroots and sectoral candidates</h4><p>Bring lived experience rather than fame to public office.</p></div></div><div class="hp"><div><h4>Fact-checkers and content creators</h4><p>Explain complex issues simply and truthfully online.</p></div></div></div>
+</div></section>
+
+<section id="impact"><span class="k">Critical evaluation</span>
+<h2>Who pays for the show?</h2>
+<p class="lead">Celebrity politics changes how Filipinos vote and how government works. Here is who it costs, who gains and what pushes back.</p>
+<h3>The costs to ordinary Filipinos</h3>
+<div class="cost"><div class="cc"><span class="ic2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14c3 0 5 2 5 5"/></svg></span><h4>Social</h4><p>Politics becomes about popularity, not policies. Less public debate on poverty, healthcare and food security.</p></div><div class="cc"><span class="ic2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-9.2-8.8A4.8 4.8 0 0 1 12 6.3a4.8 4.8 0 0 1 9.2 4.9C19 15.6 12 20 12 20z"/></svg></span><h4>Psychological</h4><p>People vote out of loyalty, not critical thinking. Supporting candidates like idols makes accountability difficult.</p></div><div class="cc"><span class="ic2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/></svg></span><h4>Material</h4><p>Governance may favor viral projects over the services farmers, workers and the poor actually need.</p></div></div>
+<h3 style="margin-top:2.5rem">Who benefits, who pays</h3>
+<div class="who"><div class="wc w1"><h4>Who benefits</h4><ul class="tg"><li>Celebrities</li><li>Political families</li><li>Media and PR teams</li></ul><p>Fame lowers the barrier to power without proven policy expertise. They gain power and influence faster.</p></div><div class="wc w2"><h4>Who bears the cost</h4><ul class="tg"><li>Ordinary voters</li><li>Marginalized communities</li></ul><p>Their needs get less attention when politicians lack expertise or put image over service.</p></div><div class="wc w3"><h4>Also affected</h4><ul class="tg"><li>Qualified but unknown candidates</li></ul><p>They struggle to compete against name recall.</p></div></div>
+<h3 style="margin-top:2.5rem">Counter-narratives</h3>
+<div class="hope"><div class="hp"><span class="ic2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2z"/><path d="M12 6v14"/></svg></span><div><h4>Voter education</h4><p>Groups teach “vote on platform, not popularity.”</p></div></div><div class="hp"><span class="ic2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-6 7-6 0 4-3 6-7 6zM12 14c0-3-2-5-6-5 0 3 2 5 6 5z"/></svg></span><div><h4>Grassroots candidates</h4><p>Sectoral leaders and party-lists push lived experience over fame.</p></div></div><div class="hp"><span class="ic2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></span><div><h4>Digital awareness</h4><p>Fact-checkers and creators explain laws and issues in simple Filipino online.</p></div></div></div>
+</section>
+
+<section id="act"><span class="k">Advocacy and reflection</span>
+<h2>Boto mo, kinabukasan mo rin.</h2>
+<p class="lead2">Hindi masama ang humanga. Masama ang bumoto lang dahil humanga. Sa TikTok at Facebook, fan edit ang campaign ad, jingle ang plataporma, at kilig ang nagiging tiwala.</p>
+<p class="qs"><small>Kaya ang tanong:</small><span>Hindi lang “Sino ang iboboto mo?”</span><span>Kundi “Paano ka bumoboto?”</span></p>
+<div class="fcw"><h3>Try the FANDOM CHECK</h3><p class="fsub">Gamitin ito bago mag-like, mag-share, o maniwala.</p>
+<div class="fc" id="fc"></div>
+<div class="pane" id="fcp" aria-live="polite"></div>
+<div class="fcm"><div class="meter"><i id="bar"></i></div><p id="res" class="d"></p></div></div>
+<div class="big"><h3 class="d" style="font-size:1.5rem">Kung tanggalin mo ang artista, edit at music, may matitira pa bang lider?</h3>
+<div class="vote"><button class="lk" id="yes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/></svg>Oo, may matitira</button><button class="lk" id="no"><svg viewBox="0 0 24 24" aria-hidden="true" style="transform:rotate(180deg)"><path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/></svg>Wala na</button></div><p id="stripT" aria-live="polite" style="text-align:center;margin-top:1rem"></p></div>
+<h3 style="margin-top:2.5rem">Ano ang magagawa mo?</h3>
+<div class="tl" id="at" role="tablist"></div><div class="pane" id="atp" aria-live="polite" style="padding:1.2rem"></div>
+<blockquote>Pwede kang maging fan at kritikal. Pwede kang kiligin at magtanong. Ang boto ay hindi fandom war, kundi kinabukasan.</blockquote>
+<h3 style="margin-top:3rem">Group reflection</h3>
+<div class="rf"><ol class="rfs"><li><span class="rn">1</span><p>Noong una, akala namin simple lang ang topic: artista na tumatakbo, politiko na nag-aartista.</p></li><li><span class="rn">2</span><p>Habang ginagawa namin ito, naintindihan namin na ang Philippine popular culture ay pulitika na rin, dahil sa TikTok, memes at fan culture nagaganap ang pangangampanya.</p></li><li><span class="rn">3</span><p>Ang problema ay hindi ang pagiging fan, kundi ang kawalan ng espasyo para magtanong—kaya ang media literacy ay dapat matalino at makatao.</p></li></ol>
+<div class="rfq"><p class="rfp">Kami rin ay nagla-like, nagsha-share, at minsan nadadala ng edit. Hindi kami nagsulat para manghusga.</p><p class="rfb">Nagsulat kami kasi kami rin ang audience.</p></div></div>
+</section>
+
+<section id="refs"><span class="k">References</span><h2>Sources</h2>
+<p class="lead">Research sources support the analysis; image and video credits identify the media used throughout the site. Select any citation link to open its source.</p>
+<h3 class="rh">Reference list</h3>
+<ul class="rl"><li>Chua, Y. T. (2025). <i>Filipino concern over online disinfo hits record high—Digital News Report 2025</i>. Tsek.ph. <a href="https://www.tsek.ph/filipino-concern-over-online-disinfo-hits-record-high-digital-news-report-2025/" target="_blank" rel="noopener">Open source</a></li><li>Newman, N., Ross Arguedas, A., Robertson, C. T., Nielsen, R. K., & Fletcher, R. (2025). <i>Digital news report 2025</i>. Reuters Institute for the Study of Journalism. <a href="https://doi.org/10.60625/risj-8qqf-jt36" target="_blank" rel="noopener">Open source</a></li><li>Office of the Vice President for Academic Affairs. (2024, January 5). <i>Social media fueled widespread dissemination of disinformation narratives during the 2022 Philippine national election campaign period</i>. University of the Philippines. <a href="https://ovpaa.up.edu.ph/research/social-media-fueled-widespread-dissemination-of-disinformation-narratives-during-the-2022-philippine-national-election-campaign-period/" target="_blank" rel="noopener">Open source</a></li><li>Promchertchoo, P. (2022, May 7). <i>‘Enormous machine spreading disinformation’ casts shadow over Philippine presidential contest</i>. CNA. <a href="https://www.channelnewsasia.com/asia/philippines-presidential-election-disinformation-mislead-voters-bongbong-leni-2667791" target="_blank" rel="noopener">Open source</a></li><li>Rogelio de la Rosa. (n.d.). In <i>Wikipedia</i>. Retrieved December 8, 2026, from <a href="https://en.wikipedia.org/wiki/Rogelio_de_la_Rosa" target="_blank" rel="noopener">Open source</a></li><li>Toral, J. (2025, March 20). <i>DIGITAL INFLUENCER | Disinformation, manipulation, and fight for truth in PH election</i>. Newsbytes.PH. <a href="https://newsbytes.ph/2025/03/20/digital-influencer-disinformation-manipulation-and-fight-for-truth-in-ph-election/" target="_blank" rel="noopener">Open source</a></li></ul>
+<h3 class="rh" style="margin-top:2.5rem">Image and video credits</h3>
+<ul class="rl"><li><b class="d">Hero slideshow, campaign rally crowd.</b> <i>Farmers from Sumilao, Bukidnon, cheer before the arrival of Vice President Leni Robredo at a Labor Day celebration in Quezon City</i> [Photograph]. (2022). China Daily. <a href="https://global.chinadaily.com.cn/a/202205/02/WS626f359fa310fd2b29e5a613.html" target="_blank" rel="noopener">Open source</a></li><li><b class="d">Hero slideshow, meeting supporters up close.</b> Celis, N. (n.d.). <i>Bongbong Marcos surrounded by supporters at the Supreme Court during the vice-presidential recount</i> [Photograph]. AFP via Getty Images. In J. McCarthy, <i>Clan politics reign but a family is divided in the race to rule the Philippines</i> (2021, November 29). KTOO. <a href="https://www.ktoo.org/2021/11/29/clan-politics-reign-but-a-family-is-divided-in-the-race-to-rule-the-philippines/" target="_blank" rel="noopener">Open source</a></li><li><b class="d">Hero slideshow, grand rally banners.</b> [Photograph of grand rally banners]. (n.d.). ISEAS – Yusof Ishak Institute. <a href="https://www.iseas.edu.sg/wp-content/uploads/2022/05/000_329M62G-copy.png" target="_blank" rel="noopener">Open source</a></li><li><b class="d">Introduction, fan edits and memes.</b> [Fan edit or meme image]. (n.d.). Pinterest. <a href="https://i.pinimg.com/736x/d6/bd/67/d6bd677a9446159ad941aac1f0740bbe.jpg" target="_blank" rel="noopener">Open source</a></li><li><b class="d">Introduction, dynasty as a brand.</b> [Collage on political dynasty branding]. (n.d.). Pinterest. <a href="https://pin.it/5f0MXmOyI" target="_blank" rel="noopener">Open source</a></li><li><b class="d">Introduction, celebrity endorsement.</b> Rappler. (2016, April 13). <i>The 2016 presidential candidates and their celebrity supporters</i> [Photograph/article]. <a href="https://www.rappler.com/entertainment/130928-2016-presidential-candidates-elections-celebrity-supporters/" target="_blank" rel="noopener">Open source</a></li><li><b class="d">Introduction, campaign as drama (video).</b> TRENDINGTV. (2021, October 9). <i>Most unforgettable political ads in the Philippines</i> [Video]. YouTube. <a href="https://youtu.be/gHYgM1Ow5O0" target="_blank" rel="noopener">Open source</a></li><li><b class="d">Background, Post-WWII.</b> <i>Portrait of Rogelio de la Rosa</i> [Photograph]. (n.d.). In EduRank, <i>45 notable alumni of Far Eastern University in Philippines</i>. <a href="https://edurank.org/uni/far-eastern-university/alumni/" target="_blank" rel="noopener">Open source</a></li><li><b class="d">Background, 1950s–1980s.</b> <i>Joseph Estrada</i> [Photograph]. (n.d.). In <i>Wikipedia</i>. Retrieved December 8, 2026, from <a href="https://en.wikipedia.org/wiki/Joseph_Estrada" target="_blank" rel="noopener">Open source</a></li><li><b class="d">Media analysis, fandom as strategy.</b> Deutsche Welle. (2022, April 28). <i>Philippine elections: The many colours, and their significance</i> [Photograph/article]. The Indian Express. <a href="https://indianexpress.com/article/explained/philippines-elections-colour-politics-explained-7891410/" target="_blank" rel="noopener">Open source</a></li><li><b class="d">Media analysis, memes as resistance.</b> <i>Flood? Still have to get to work on time</i> [Meme]. (n.d.). Quickmeme. <a href="http://www.quickmeme.com/meme/357vdt" target="_blank" rel="noopener">Open source</a></li><li><b class="d">Media analysis, disinformation headlines.</b> See the three headline entries in the reference list above.</li></ul>
+</section>
+<footer class="d"><span>Baldosa, Berja, Dejarme, De Vera, Florendo</span><br><span>BEED-2A</span><br><span>GE Elec 3 · Philippine Popular Culture · Final Project</span></footer>
+
+<script>
+const $=s=>document.getElementById(s);
+function tabs(id,pid,data){const t=$(id);data.forEach((d,i)=>{const b=document.createElement('button');b.textContent=d[0];b.role='tab';b.onclick=()=>{[...t.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');$(pid).innerHTML=d[1]};t.appendChild(b);if(!i)b.click()})}
+$('campaignVideo').hidden=true;
+const acc=[["assets/image-01.jpg","Fan edits and memes","No policy debate, just slow-mo, trending sounds and relatable moments.","#0038A8"],["assets/image-02.jpg","Dynasty as a brand","Family names and history become content, remixed into collages and nostalgia edits.","#CE1126"],["assets/image-03.jpg","Celebrity endorsement","When your idol endorses a candidate, it feels like your barkada did.","#a07d00"],["assets/image-04.jpg","Campaign as drama","Hugs, family and emotional stories come before the platform.","#002a7d"]];
+acc.forEach((a,i)=>{const b=document.createElement('button');b.type='button';b.style.setProperty('--sh',a[3]);b.setAttribute('aria-pressed',i===0?'true':'false');b.innerHTML=`<span class="ic" style="background-image:url(${a[0]})" role="img" aria-label="${a[1]}"></span><b>${a[1]}</b><span class="x">${a[2]}</span>`;b.onclick=()=>{[...$('acc').children].forEach(x=>{x.classList.remove('open');x.setAttribute('aria-pressed','false')});b.classList.add('open');b.setAttribute('aria-pressed','true');const showVideo=i===3;$('campaignVideo').hidden=!showVideo;$('campaignVideo').setAttribute('aria-hidden',String(!showVideo))};if(!i)b.classList.add('open');$('acc').appendChild(b)});
+
+const SV=(b)=>`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${b}</svg>`;
+const ERA=[
+{t:"The first stars enter",p:"After World War II, film fame starts to become political capital. Rogelio de la Rosa, the most popular film actor of the first postwar decade, was elected senator in 1957.",tags:["Rogelio de la Rosa","Senator, 1957"],cap:"Rogelio de la Rosa",alt:"Black-and-white studio portrait of Rogelio de la Rosa",pos:"50% 25%",src:"data:image/jpeg;base64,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",
+art:SV(`<rect width="400" height="300" fill="#0038A8"/><g transform="translate(305 75)"><circle r="46" fill="none" stroke="#FCD116" stroke-width="20" stroke-dasharray="6 15"/><circle r="24" fill="#FCD116"/></g><g transform="rotate(-11 200 190)"><rect x="-30" y="140" width="460" height="100" fill="#0b1a3f"/><line x1="-30" x2="430" y1="150" y2="150" stroke="#fff" stroke-width="7" stroke-dasharray="10 9"/><line x1="-30" x2="430" y1="230" y2="230" stroke="#fff" stroke-width="7" stroke-dasharray="10 9"/><rect x="-10" y="160" width="92" height="60" fill="#CE1126"/><rect x="92" y="160" width="92" height="60" fill="#eef2fb"/><rect x="194" y="160" width="92" height="60" fill="#FCD116"/><rect x="296" y="160" width="92" height="60" fill="#CE1126"/><g transform="translate(240 190) scale(.8)" fill="#0b1a3f">STAR</g></g>`)},
+{t:"Name recall wins",p:"Actors like Joseph “Erap” Estrada and Ramon Revilla Sr. prove that name recognition alone can win elections.",tags:["Joseph “Erap” Estrada","Ramon Revilla Sr."],cap:"Press conference",alt:"A man in a barong speaking into a microphone and pointing at the camera",pos:"50% 25%",
+art:SV(`<rect width="400" height="300" fill="#CE1126"/><g transform="rotate(5 200 150)"><rect x="105" y="28" width="190" height="244" rx="6" fill="#fff"/><circle cx="200" cy="105" r="52" fill="#0038A8"/><g transform="translate(200 105) scale(1.5)" fill="#FCD116">STAR</g><text x="200" y="215" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-weight="800" font-size="38" fill="#CE1126">BOTO</text><rect x="140" y="235" width="120" height="8" fill="#0b1a3f"/></g><g transform="translate(318 238) rotate(-8)"><rect x="-34" y="-34" width="68" height="68" rx="8" fill="#FCD116"/><path d="M-18 0 -5 14 20-16" fill="none" stroke="#0b1a3f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g>`)},
+{t:"TV makes national names",p:"Television turns entertainers into household names overnight. Elections become about personality, not party. Only big network stars can afford centralized, expensive campaigns.",tags:["Television","Network stars"],cap:"Primetime television",
+art:SV(`<rect width="400" height="300" fill="#FCD116"/><path d="M160 58 200 24M240 58 200 24" stroke="#0b1a3f" stroke-width="6" stroke-linecap="round"/><rect x="60" y="58" width="280" height="196" rx="26" fill="#0b1a3f"/><rect x="80" y="76" width="210" height="160" rx="14" fill="#fff"/><g><rect x="80" y="76" width="30" height="110" fill="#eef2fb"/><rect x="110" y="76" width="30" height="110" fill="#FCD116"/><rect x="140" y="76" width="30" height="110" fill="#0038A8"/><rect x="170" y="76" width="30" height="110" fill="#CE1126"/><rect x="200" y="76" width="30" height="110" fill="#0b1a3f"/><rect x="230" y="76" width="30" height="110" fill="#CE1126"/><rect x="260" y="76" width="30" height="110" fill="#0038A8"/></g><rect x="80" y="186" width="210" height="50" fill="#0038A8"/><g transform="translate(112 211) scale(.65)" fill="#FCD116">STAR</g><rect x="140" y="204" width="110" height="8" fill="#fff"/><rect x="140" y="218" width="70" height="8" fill="#fff" opacity=".7"/><circle cx="315" cy="105" r="11" fill="#FCD116"/><circle cx="315" cy="140" r="11" fill="#CE1126"/><rect x="302" y="230" width="26" height="6" rx="3" fill="#FCD116"/>`)},
+{t:"Everyone can be famous",p:"Vloggers, TikTokers and influencers run too. Fame is cheaper and faster, fandoms become online campaign volunteers, and 30-second ads give way to viral reels, memes and livestreams.",tags:["Vloggers","TikTokers","Influencers"],cap:"Vertical video",
+art:SV(`<defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0038A8"/><stop offset="1" stop-color="#CE1126"/></linearGradient></defs><rect width="400" height="300" fill="#0b1a3f"/><circle cx="70" cy="70" r="12" fill="#CE1126"/><circle cx="345" cy="60" r="8" fill="#FCD116"/><circle cx="330" cy="250" r="14" fill="#0038A8"/><rect x="125" y="16" width="150" height="290" rx="26" fill="#fff"/><rect x="133" y="26" width="134" height="270" rx="18" fill="url(#pg)"/><circle cx="200" cy="140" r="30" fill="#FCD116"/><path d="M192 126 218 140 192 154z" fill="#0b1a3f"/><circle cx="148" cy="222" r="9" fill="#FCD116"/><rect x="164" y="214" width="70" height="7" rx="3.5" fill="#fff"/><rect x="164" y="228" width="46" height="7" rx="3.5" fill="#fff" opacity=".7"/><g fill="#fff"><path d="M250 190c-6-6-14 1-8 8l8 8 8-8c6-7-2-14-8-8z" transform="translate(-4 8)"/></g><path d="M298 130c-7-8-18 1-10 10l10 10 10-10c8-9-3-18-10-10z" fill="#CE1126"/><path d="M92 170c-5-6-13 1-7 7l7 7 7-7c6-7-2-13-7-7z" fill="#FCD116"/>`)}
+];
+ERA.forEach(e=>e.art=e.art.replace(/STAR/g,'@@'));
+const STARP='<path d="M0-22 5.3-7.3 20.9-6.8 8.6 2.8 12.9 17.8 0 9 -12.9 17.8 -8.6 2.8 -20.9-6.8 -5.3-7.3z"/>';
+ERA.forEach(e=>e.art=e.art.replace(/@@/g,STARP));
+const eraHTML=i=>{const e=ERA[i];return `<div class="era"><figure>${e.art}<img src="${e.src||`assets/era-${i+1}.jpg`}" alt="${e.alt||''}" style="object-position:${e.pos||'center'}" onerror="this.remove()"><figcaption>${e.cap}</figcaption></figure><div><span class="ep">${i+1} of 4</span><h3>${e.t}</h3><p>${e.p}</p><ul class="tg">${e.tags.map(x=>`<li>${x}</li>`).join('')}</ul><button class="nxe" type="button">${i<3?'Next: '+EN[i+1]:'Back to the start'}</button></div></div>`};
+const EN=["Post-WWII","1950s–1980s","After 1986","2010s–2026"];EN.forEach((n,i)=>{const b=document.createElement('button');b.innerHTML=`<i>${i+1}</i>${n}`;b.role='tab';b.onclick=()=>{[...$('tl').children].forEach(x=>{x.classList.remove('on');x.ariaSelected='false'});b.classList.add('on');b.ariaSelected='true';$('tlp').innerHTML=eraHTML(i);$('tlp').querySelector('.nxe').onclick=()=>$('tl').children[(i+1)%4].click()};$('tl').appendChild(b);if(!i)b.click()});
+const CI=['<path d="M3 10l9-6 9 6M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/>','<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M8 21h8M9 3l3 3 3-3"/>','<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14c3 0 5 2 5 5"/>','<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>'];
+const ch=[["Colonial and populist history","Filipinos are used to “savior” figures. Leaders are seen as patrons, not just policymakers."],["Commercialized media","TV networks from the 1960s turned celebrities into household names. Fame equals instant brand recognition."],["Weak political parties","Parties lack strong ideology, so voters choose based on who is familiar and trustworthy."],["Entertainment–politics link","Campaigns use concerts, jingles and endorsements. Politics is treated like showbiz."]];
+ch.forEach((c,i)=>{const b=document.createElement('button');b.innerHTML=`<svg class="ci" viewBox="0 0 24 24" aria-hidden="true">${CI[i]}</svg>${c[0]}`;b.onclick=()=>{[...$('chips').children].forEach(x=>x.classList.remove('on'));b.classList.add('on');$('chp').innerHTML=`<div class="why"><span class="bd"><svg viewBox="0 0 24 24" aria-hidden="true">${CI[i]}</svg></span><p>${c[1]}</p></div>`};$('chips').appendChild(b);if(!i)b.click()});
+
+
+const MI=['<path d="M12 20s-7-4.4-9.2-8.8A4.8 4.8 0 0 1 12 6.3a4.8 4.8 0 0 1 9.2 4.9C19 15.6 12 20 12 20z"/>','<path d="M3 10v4h3l7 4V6l-7 4H3z"/><path d="M16.5 9a4 4 0 0 1 0 6M19 7a7 7 0 0 1 0 10"/>','<circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9.5h.01M15 9.5h.01"/>'];
+const MED=[{n:"Fandom as strategy",c:"blue",img:"media-1",alt:"Supporters holding a long banner reading Forever Champ, Manny Pacman Paquiao for President",cap:"Supporters carry a “Manny ‘Pacman’ Paquiao for President” banner.",q:"When fandom becomes a voting strategy",pts:[["Algorithms favor personality","They prioritize personality over substance."],["Parasocial bonds","Voters feel they personally know and trust candidates without seeing their track record."],["Fans as volunteers","Fan communities act as campaign armies, driven by loyalty rather than policy."]]},
+{n:"Disinformation",c:"red",imgs:[{src:"media-2",fit:"wide",alt:"News headline: Enormous machine spreading disinformation casts shadow over Philippine presidential contest",cap:"A news headline on disinformation in the Philippine presidential contest."},{src:"media-4",fit:"wide",alt:"Blog headline: Digital influencer, disinformation, manipulation, and fight for truth in PH election",cap:"A blog post on disinformation and manipulation in the Philippine election."},{src:"media-5",fit:"wide",alt:"Headline: Social media fueled widespread dissemination of disinformation narratives during the 2022 Philippine national election campaign period",cap:"A report headline on disinformation in the 2022 election campaign (5 Jan 2024)."}],img:"media-2",fit:"wide",alt:"News headline: Enormous machine spreading disinformation casts shadow over Philippine presidential contest",cap:"A news headline on disinformation in the Philippine presidential contest.",q:"“Hindi na kailangang totoo, basta viral”",stat:1,pts:[["Fake news looks like entertainment","It arrives as memes, vlogs, blind items, emotional stories and even AI-generated comments."],["Borrowed trust","Vloggers and anonymous accounts use celebrity trust-building techniques and bypass fact-checking."],["Speed over truth","What entertains spreads faster than what is true."]]},
+{n:"Memes as resistance",c:"sun",img:"media-3",alt:"Flood meme showing a man in a partly submerged car with the caption: Flood? Still have to get to work on time",cap:"Flood meme: humor as a way to cope with a crisis.",q:"“Tawa muna, laban pagkatapos”",pts:[["Satire reaches new audiences","Memes and parody videos let ordinary Filipinos criticize corruption, such as the flood control scandals, and reach people who skip formal news."],["Laughter as safe speech","It becomes a viral way to speak truth to power."]]}];
+const medHTML=i=>{const m=MED[i];const L=m.imgs||[{src:m.img,fit:m.fit,alt:m.alt,cap:m.cap}];return `<div class="mp"><div class="mfs">${L.map(f=>`<figure class="mf ${f.fit||''}"><img src="assets/${f.src}.jpg" alt="${f.alt}" onerror="this.closest('figure').remove()"><figcaption>${f.cap}</figcaption></figure>`).join('')}</div><div class="mr"><div class="mq ${m.c}"><span class="bd"><svg viewBox="0 0 24 24" aria-hidden="true">${MI[i]}</svg></span><div class="mqt">${m.q}</div></div><ul class="mpts">${m.pts.map(x=>`<li><b class="d">${x[0]}</b><span>${x[1]}</span></li>`).join('')}</ul>${m.stat?'<div class="stat"><span class="n" id="cnt">0%</span><span>of Filipinos expressed concern over the spread of disinformation in early 2025.</span></div>':''}</div></div>`};
+let ct;function countUp(){clearInterval(ct);const el=$('cnt');if(matchMedia('(prefers-reduced-motion:reduce)').matches){el.textContent='67%';return}let n=0;ct=setInterval(()=>{el.textContent=++n+'%';if(n>=67)clearInterval(ct)},18)}
+MED.forEach((m,i)=>{const b=document.createElement('button');b.innerHTML=`<svg class="ci" viewBox="0 0 24 24" aria-hidden="true">${MI[i]}</svg>${m.n}`;b.role='tab';b.onclick=()=>{[...$('mt').children].forEach(x=>{x.classList.remove('on');x.ariaSelected='false'});b.classList.add('on');b.ariaSelected='true';$('mtp').innerHTML=medHTML(i);if(m.stat)countUp()};$('mt').appendChild(b);if(!i)b.click()});
+
+const F=[["F","Feeling muna o facts muna?","Natuwa, kinilig, o nainis ka ba? Ang emosyon ay valid, pero hindi ito ebidensya."],["A","Ano ang agenda?","Sino ang gumawa: campaign team, fan account o paid endorser? Ano ang gusto nilang gawin mo?"],["N","Nasaan ang nagawa?","May batas, proyekto o voting record ba? Kung walang track record, iyon na mismo ang sagot."],["D","Dinisenyo ba para mag-viral?","Trending sound at magandang edit ay hindi ibig sabihin na magaling mamuno."],["O","Opposing view","Ano ang kritisismo o kabiguan na hindi pinakita?"],["M","May ebidensya o meme lang?","I-check sa COMELEC, reputable news, at fact-checkers tulad ng Rappler Fact Check at VERA Files."]];
+const IC=['<path d="M12 20s-7-4.4-9.2-8.8A4.8 4.8 0 0 1 12 6.3a4.8 4.8 0 0 1 9.2 4.9C19 15.6 12 20 12 20z"/>','<path d="M3 10v4h3l7 4V6l-7 4H3z"/><path d="M16.5 9a4 4 0 0 1 0 6M19 7a7 7 0 0 1 0 10"/>','<path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h7"/>','<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/>','<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>','<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>'];
+const done=new Set();
+const CHK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+function fcUpdate(){$('bar').style.width=done.size/6*100+'%';$('res').textContent=done.size<6?`${done.size} of 6 checked`:'Pasado! You read the post as media, not just as a fan.';[...$('fc').children].forEach((b,j)=>b.classList.toggle('done',done.has(j)))}
+function fcShow(i){const f=F[i];[...$('fc').children].forEach((x,j)=>x.classList.toggle('on',j==i));$('fcp').innerHTML=`<div class="fcq"><span class="fl">${f[0]}</span><div class="fb"><h3>${f[1]}</h3><div class="fr"><p>${f[2]}</p><button type="button" class="ck${done.has(i)?' on':''}" aria-pressed="${done.has(i)}" aria-label="Mark as checked" title="Mark as checked">${CHK}</button></div></div></div>`;$('fcp').querySelector('.ck').onclick=()=>{if(done.has(i)){done.delete(i);fcUpdate();fcShow(i)}else{done.add(i);fcUpdate();const nx=F.findIndex((_,j)=>j>i&&!done.has(j));if(nx>-1)setTimeout(()=>fcShow(nx),350);else fcShow(i)}}}
+F.forEach((f,i)=>{const b=document.createElement('button');b.innerHTML=`<svg class="fi" viewBox="0 0 24 24" aria-hidden="true">${IC[i]}</svg><span>${f[0]}</span><em class="tk">${CHK}</em>`;b.ariaLabel=f[1];b.onclick=()=>fcShow(i);$('fc').appendChild(b)});
+fcShow(0);fcUpdate();
+const vt={yes:'Kung oo, pag-aralan mo pa siya.',no:'Kung hindi, fandom lang iyan, hindi plataporma.'};['yes','no'].forEach(k=>$(k).onclick=()=>{$('yes').classList.toggle('on',k=='yes');$('no').classList.toggle('on',k=='no');$('stripT').textContent=vt[k]});
+const AI=['<circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/>','<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/>','<path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2z"/><path d="M12 6v14"/>'];
+const AT=[["Botante",[["3-source rule","Official source, reputable news, fact-check."],["Ihiwalay ang artista sa kandidato","“Iboboto ko ba siya kung hindi siya sikat?”"],["Huwag i-share ang hindi verified","Ang share ay endorsement din."],["I-pause ang algorithm","Sadyang maghanap ng ibang perspective."]]],["Creator o fan account",[["I-label ang fan content","Huwag gawing mukhang news."],["Huwag gamitin ang fandom para manira","Iwasan ang fake quote o edited video."],["Gamitin ang reach","Kung kaya mong magpa-trend ng fancam, kaya mo ring magpa-trend ng “paano mag-check ng track record.”"]]],["Paaralan at policymakers",[["Ituro ang media literacy nang pang-Gen Z","Algorithm, fan edit bilang propaganda, verification."],["Voter education kung nasaan ang kabataan","TikTok at Reels, COMELEC guides, YOUTHink."],["Humingi ng transparency","Kung bayad, sponsored o organic ang viral political post."]]]];
+AT.forEach((a,i)=>{const b=document.createElement('button');b.innerHTML=`<svg class="ci" viewBox="0 0 24 24" aria-hidden="true">${AI[i]}</svg>${a[0]}`;b.role='tab';b.onclick=()=>{[...$('at').children].forEach(x=>{x.classList.remove('on');x.ariaSelected='false'});b.classList.add('on');b.ariaSelected='true';$('atp').innerHTML=`<div class="act">${a[1].map(x=>`<div class="ai"><b class="d">${x[0]}</b><span>${x[1]}</span></div>`).join('')}</div>`};$('at').appendChild(b);if(!i)b.click()});
+const links=[...document.querySelectorAll('nav a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash=='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section').forEach(x=>io.observe(x));
+const HS=[["assets/image-05.jpg","Campaign rally crowd, 2022"],["assets/image-06.jpg","Meeting supporters up close"],["assets/image-07.jpg","Grand rally banners, 2022"]];
+let hi=0,ht;const hs=HS.map((a,i)=>{const d=document.createElement('div');d.className='hs';d.style.backgroundImage=`url(${a[0]})`;$('hsl').appendChild(d);const b=document.createElement('button');b.ariaLabel=a[1];b.onclick=()=>show(i,1);$('dots').appendChild(b);return d});
+function show(i,u){hi=(i+hs.length)%hs.length;hs.forEach((d,j)=>d.classList.toggle('on',j==hi));[...$('dots').children].forEach((b,j)=>b.classList.toggle('on',j==hi));$('cap').textContent=HS[hi][1];if(u){clearInterval(ht);auto()}}
+function auto(){ht=setInterval(()=>show(hi+1),5000)}
+$('pv').onclick=()=>show(hi-1,1);$('nx').onclick=()=>show(hi+1,1);show(0);auto();
+</script>
+</body>
+</html>
+
+
+
+
+
